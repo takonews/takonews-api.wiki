@@ -38,6 +38,8 @@ titleについて検索をかける。
 
 [GoogleのWebAPI設計とWebAPI設計のベストプラクティスを比較してみる](http://qiita.com/howdy39/items/3b2b14ce73ec44c54f7b#%E3%81%84%E3%81%A4%E4%BD%95%E6%99%82%E3%82%82ssl-%E9%80%9A%E4%BF%A1%E3%82%92%E4%BD%BF%E3%81%8A%E3%81%86)
 
+[Core Reporting API - リファレンス ガイド](https://developers.google.com/analytics/devguides/reporting/core/v3/reference?hl=ja#filters)
+
 ## 現状
 |項目|Takonews|補足|
 |------|:---:|---|
