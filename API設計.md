@@ -1,4 +1,4 @@
-|項目|GoogleWebAPI|補足|
+|項目|Takonews|補足|
 |------|:---:|---|
 |RESTful な URL にしよう|○||
 |いつ何時も、SSL 通信を使おう|○||
