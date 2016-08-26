@@ -1,3 +1,36 @@
+## URL設計
+
+RESTfulを指向する。またバージョンはURLに含まれる。
+つまり、
+
+* GET /api/v1/articles
+
+のようにアクセスする。
+
+## 返却値
+
+jsonによる返却の他レスポンスヘッダーに前ページと次ページへのリンクを含める予定。
+
+## クエリパラメータ
+
+現在sort, fields, start-date, end-date, titleが使用可能。
+
+### sort
+
+例えばidについて昇順でソートしたい場合は?sort=-idとする。
+逆に降順でソートしたい場合は?sort=idとする。
+デフォルトでは?sort=-published_atでソートされる。
+
+### start-date, end-date
+
+start-dateは開始日、end-dateは終了日を示す。
+指定する日付は2000-01-01のようにする。
+デフォルトでは今日のarticlesを返すようになっている。
+
+### title
+
+titleについて検索をかける。
+現状1単語の部分一致検索のみである。
 
 ## リファレンス
 
