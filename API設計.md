@@ -3,7 +3,7 @@
 RESTfulを指向する。またバージョンはURLに含まれる。
 つまり、
 
-* GET /api/v1/articles
+* GET /api/v2/articles
 
 のようにアクセスする。
 
