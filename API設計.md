@@ -32,6 +32,14 @@ start-dateは開始日、end-dateは終了日を示す。
 titleについて検索をかける。
 現状1単語の部分一致検索のみである。
 
+### page[offset]
+
+オフセット値を定める。デフォルトは0
+
+### page[limit]
+
+リミットを定める。デフォルトは20。
+
 ## リファレンス
 
 [翻訳: WebAPI 設計のベストプラクティス](http://qiita.com/mserizawa/items/b833e407d89abd21ee72#restful-%E3%81%AA-url-%E3%81%AB%E3%81%97%E3%82%88%E3%81%86)
@@ -39,6 +47,8 @@ titleについて検索をかける。
 [GoogleのWebAPI設計とWebAPI設計のベストプラクティスを比較してみる](http://qiita.com/howdy39/items/3b2b14ce73ec44c54f7b#%E3%81%84%E3%81%A4%E4%BD%95%E6%99%82%E3%82%82ssl-%E9%80%9A%E4%BF%A1%E3%82%92%E4%BD%BF%E3%81%8A%E3%81%86)
 
 [Core Reporting API - リファレンス ガイド](https://developers.google.com/analytics/devguides/reporting/core/v3/reference?hl=ja#filters)
+
+[json-api](http://jsonapi.org/format/)
 
 ## 現状
 |項目|Takonews|補足|
